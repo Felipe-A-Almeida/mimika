@@ -5,16 +5,18 @@ import GamePlay from '@/components/GamePlay';
 import VictoryScreen from '@/components/VictoryScreen';
 import Footer from '@/components/Footer';
 import SEO from '@/components/SEO';
+import { getSeoForPath } from '@/seo/config';
 
 function GameRouter() {
   const { phase } = useGame();
+  const seo = getSeoForPath('/');
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <SEO
-        title="Mimika - Jogo de Mímica Online Grátis para Jogar com Amigos"
-        description="Mimika é o jogo de mímica online grátis para jogar no navegador com amigos e família. Sem download, sem cadastro. Crie categorias com IA e divirta-se!"
-        canonicalPath="/"
+        title={seo.title}
+        description={seo.description}
+        canonicalPath={seo.path}
       />
       <main className="flex-1 flex flex-col items-center justify-center py-8 px-4">
         {phase === 'setup' && (

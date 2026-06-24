@@ -1,0 +1,27 @@
+[
+  {
+    "path": "/",
+    "title": "Mimika - Jogo de Mímica Online Grátis para Jogar com Amigos",
+    "description": "Mimika é o jogo de mímica online grátis para jogar no navegador com amigos e família. Sem download, sem cadastro. Crie categorias com IA e divirta-se!"
+  },
+  {
+    "path": "/about",
+    "title": "Sobre o Mimika - Jogo de Mímica Online Grátis",
+    "description": "Conheça o Mimika: jogo de mímica online gratuito para jogar com amigos e família, com categorias geradas por inteligência artificial."
+  },
+  {
+    "path": "/contact",
+    "title": "Contato - Mimika | Jogo de Mímica Online",
+    "description": "Entre em contato com a equipe do Mimika. Envie dúvidas, sugestões ou relate problemas sobre o jogo de mímica online."
+  },
+  {
+    "path": "/privacy-policy",
+    "title": "Política de Privacidade - Mimika",
+    "description": "Política de privacidade do Mimika, jogo de mímica online gratuito. Saiba como tratamos seus dados."
+  },
+  {
+    "path": "/terms-of-service",
+    "title": "Termos de Serviço - Mimika",
+    "description": "Termos de serviço do Mimika, jogo de mímica online gratuito. Conheça as regras de uso."
+  }
+]
