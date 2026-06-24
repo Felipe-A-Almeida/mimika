@@ -1,5 +1,6 @@
-import { useEffect } from 'react';
+import { useLayoutEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { canonicalUrl } from '@/seo/config';
 
 interface SEOProps {
   title: string;
@@ -31,14 +32,12 @@ function upsertCanonical(href: string) {
 export default function SEO({ title, description, canonicalPath }: SEOProps) {
   const location = useLocation();
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     document.title = title;
     upsertMeta('description', description);
 
     const path = canonicalPath ?? location.pathname;
-    const origin =
-      typeof window !== 'undefined' ? window.location.origin : 'https://mimika.com.br';
-    const canonical = `${origin}${path === '/' ? '/' : path.replace(/\/$/, '')}`;
+    const canonical = canonicalUrl(path);
     upsertCanonical(canonical);
 
     // Open Graph + Twitter sync

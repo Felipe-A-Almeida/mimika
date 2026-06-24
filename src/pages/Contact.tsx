@@ -7,8 +7,10 @@ import { Label } from '@/components/ui/label';
 import { toast } from '@/hooks/use-toast';
 import Footer from '@/components/Footer';
 import SEO from '@/components/SEO';
+import { getSeoForPath } from '@/seo/config';
 
 export default function Contact() {
+  const seo = getSeoForPath('/contact');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
@@ -23,10 +25,7 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
-      <SEO
-        title="Contato - Mimika | Jogo de Mímica Online"
-        description="Entre em contato com a equipe do Mimika. Envie dúvidas, sugestões ou relate problemas sobre o jogo de mímica online."
-      />
+      <SEO title={seo.title} description={seo.description} canonicalPath={seo.path} />
       <div className="max-w-xl w-full mx-auto flex-1 py-12 px-4">
         <h1 className="text-4xl font-bold mb-2 text-foreground">Contato</h1>
         <p className="text-muted-foreground mb-8">
